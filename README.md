@@ -1,5 +1,7 @@
 # Box Opener
 
+![Box Opener](screenshots/mod-publication/cover-image.png)
+
 <details open>
 <summary>Deutsch</summary>
 
