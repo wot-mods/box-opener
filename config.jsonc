@@ -1,0 +1,7 @@
+{
+    // Pause in seconds between two requests of 5 boxes each, 0.5 to 10. The client itself allows a
+    // click every 1.1 seconds. Raise it if the server reports that the last operation still runs.
+    "pauseSeconds": 1.2,
+    // Log level: "error" logs only errors, "info" also how many boxes each run opened.
+    "logLevel": "error"
+}

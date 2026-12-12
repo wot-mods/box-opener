@@ -1,0 +1,7 @@
+<root>
+    <id>box-opener</id>
+    <version>1.0.0</version>
+    <name>Box Opener</name>
+    <description>Opens all event boxes of one kind with a single click and lists the rewards together.</description>
+    <wgClientSeries>2.4.2</wgClientSeries>
+</root>
