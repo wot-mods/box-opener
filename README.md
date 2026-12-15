@@ -17,6 +17,8 @@ Update: Ersetz die alte `.wotmod` durch die neue. Soll er wieder weg? Lösch ein
 
 Ein Klick, und alle deine Event-Kisten einer Sorte sind offen. Keine Videos, kein Weiterklicken.
 
+Zum Mod gibt es ein [kurzes Video auf YouTube](https://youtu.be/6i0iG6MSVKc).
+
 - Im Fenster der Kisten steht neben „1 Stk.“ und „5 Stk.“ ein dritter Knopf: „Alle (60 Stk.)“. Die Zahl ist immer dein aktueller Vorrat dieser Sorte.
 - Wähl ihn aus und klick auf „Öffnen“. Der Mod öffnet die Kisten in Fünferpacks, bei 60 Stück dauert das etwa 15 Sekunden.
 - Danach siehst du alle Belohnungen in einer gemeinsamen Liste. Schließ sie, und du bist wieder bei den Kisten und kannst die nächste Sorte nehmen.
@@ -52,6 +54,8 @@ Update: swap the old `.wotmod` for the new one. Want it gone? Just delete the `.
 
 One click and all your event boxes of one kind are open. No videos, no clicking through.
 
+There's a [short video on YouTube](https://youtu.be/6i0iG6MSVKc) about the mod.
+
 - In the box window there's a third button next to "1 pc." and "5 pcs.": "All (60 pcs.)". The number is always your current stock of that kind.
 - Pick it and hit the open button. The mod opens the boxes in packs of five, 60 of them take about 15 seconds.
 - Then you get all rewards in one list. Close it and you're back at the boxes, ready for the next kind.
@@ -86,6 +90,8 @@ One click and all your event boxes of one kind are open. No videos, no clicking 
 ## Описание
 
 Один клик, и все твои коробки одного вида открыты. Без роликов и лишних нажатий.
+
+О моде есть [короткое видео на YouTube](https://youtu.be/6i0iG6MSVKc).
 
 - В окне коробок рядом с «1» и «5» есть третья кнопка: «Все (60)». Число всегда показывает твой текущий запас этого вида.
 - Выбери её и нажми кнопку открытия. Мод открывает коробки по пять штук, 60 коробок займут около 15 секунд.
